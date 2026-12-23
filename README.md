@@ -1,4 +1,6 @@
-# Reza (`@rezamxs`)
+<p align="center">
+  <img src="./assets/banner.gif" alt="Reza (@rezamxs): Windows Desktop Apps, Python Data Systems, Browser Extensions" width="100%" />
+</p>
 
 Software developer building native Windows desktop applications in Rust and .NET, Python data and research systems, and lightweight browser extensions for Persian users.
 
