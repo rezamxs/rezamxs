@@ -1,0 +1,30 @@
+# Reza (`@rezamxs`)
+
+Software developer building native Windows desktop applications in Rust and .NET, Python data and research systems, and lightweight browser extensions for Persian users.
+
+## Featured projects
+
+| Project | Stack | Description | Releases |
+|---|---|---|---|
+| [MonitoringXS](https://github.com/rezamxs/MonitoringXS) | C#, .NET 10, WinUI 3 | Native Windows resource monitor that groups related processes into logical applications and tracks CPU, memory, disk, network, and GPU usage. | [![Release](https://img.shields.io/github/v/release/rezamxs/MonitoringXS?include_prereleases&sort=semver)](https://github.com/rezamxs/MonitoringXS/releases) |
+| [OnyxView](https://github.com/rezamxs/OnyxView) | Rust, egui, libVLC | Minimal Windows media viewer for photos, GIFs, audio, and video in one unified playlist with a dark glass interface. | [![Release](https://img.shields.io/github/v/release/rezamxs/OnyxView?sort=semver)](https://github.com/rezamxs/OnyxView/releases) |
+| [Farsify](https://github.com/rezamxs/Farsify) | JavaScript, WebExtension | Chrome and Firefox extension that translates web pages and selected text into Persian with viewport-first live progress and bilingual reading. | [![Release](https://img.shields.io/github/v/release/rezamxs/Farsify?sort=semver)](https://github.com/rezamxs/Farsify/releases) |
+| [FarsiSub](https://github.com/rezamxs/farsisub) | JavaScript, Gemini API | Chrome and Firefox extension that translates English YouTube captions into synced Persian subtitles. | [![Release](https://img.shields.io/github/v/release/rezamxs/farsisub?sort=semver)](https://github.com/rezamxs/farsisub/releases) |
+| [Adaptive Trader AI](https://github.com/rezamxs/Adaptive-Trader-AI) | Python, FastAPI, MT5 | Research algorithmic trading platform with MetaTrader 5 data pipelines, time-series evaluation, and signal-only risk controls. | Research |
+
+## Focus areas and tools
+
+- **Windows desktop & systems:** Rust, C# (.NET 10, WinUI 3), Windows IPC, PowerShell, MSI and Inno Setup installers
+- **Backend & data:** Python, FastAPI, SQLite, time-series data pipelines
+- **Web & browser extensions:** TypeScript, JavaScript (Manifest V3 for Chrome and Firefox), HTML, CSS
+- **Automation & quality:** GitHub Actions CI/CD, CodeQL, automated tests, cross-browser packaging
+
+---
+
+<div dir="rtl">
+
+### خلاصه فارسی
+
+توسعه‌دهنده نرم‌افزار با تمرکز بر ساخت برنامه‌های بومی دسکتاپ ویندوز با Rust و .NET، سامانه‌های داده و پژوهشی با Python و افزونه‌های سبک مرورگر برای کاربران فارسی‌زبان. برای دانلود مستقیم نسخه‌های آماده هر پروژه می‌توانید به بخش Releases در جدول بالا سر بزنید.
+
+</div>
