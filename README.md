@@ -19,6 +19,12 @@ Software developer building native Windows desktop applications in Rust and .NET
 - **Web & browser extensions:** TypeScript, JavaScript (Manifest V3 for Chrome and Firefox), HTML, CSS
 - **Automation & quality:** GitHub Actions CI/CD, CodeQL, automated tests, cross-browser packaging
 
+## Contact
+
+[![Email](https://img.shields.io/badge/Email-rezaalizaedeh%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rezaalizaedeh@gmail.com)
+[![X](https://img.shields.io/badge/X-%40Reza__ali25-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Reza_ali25)
+[![Telegram](https://img.shields.io/badge/Telegram-%40rezam__xs-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/rezam_xs)
+
 ---
 
 <div dir="rtl">
