@@ -9,10 +9,10 @@ Software developer building native Windows desktop applications in Rust and .NET
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/MonitoringXS"><img src="./assets/previews/monitoringxs.jpg" alt="Illustration of grouped process usage with sample data" width="100%"><br><strong>Monitoring XS</strong></a>
+      <a href="https://github.com/rezamxs/MonitoringXS"><img src="./assets/previews/monitoringxs.jpg" alt="Monitoring XS showing grouped Windows applications with live CPU, memory, disk, network, and GPU metrics" width="100%"><br><strong>Monitoring XS</strong></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/OnyxView"><img src="./assets/previews/onyxview.jpg" alt="Photo viewer and Persian playlist on Windows" width="100%"><br><strong>OnyxView</strong></a>
+      <a href="https://github.com/rezamxs/OnyxView"><img src="./assets/previews/onyxview.jpg" alt="OnyxView photo viewer and mixed-media playlist on Windows" width="100%"><br><strong>OnyxView</strong></a>
     </td>
   </tr>
   <tr>
