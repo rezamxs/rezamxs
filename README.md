@@ -23,14 +23,6 @@ Software developer building native Windows desktop applications in Rust and .NET
       <a href="https://github.com/rezamxs/farsisub"><img src="./assets/previews/farsisub.jpg" alt="Persian captions and appearance controls in a sample player" width="100%"><br><strong>FarsiSub</strong></a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/Adaptive-Trader-AI"><img src="./assets/previews/adaptive.jpg" alt="Research dashboard with simulated data" width="100%"><br><strong>Adaptive Trader AI</strong></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/hark-vazirmatn"><img src="./assets/previews/hark.jpg" alt="Persian text alignment before and after enabling the extension" width="100%"><br><strong>Hark Vazirmatn</strong></a>
-    </td>
-  </tr>
 </table>
 
 ### Project details and releases
