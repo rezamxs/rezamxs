@@ -45,7 +45,7 @@ Software developer building native Windows desktop applications in Rust and .NET
 
 ## Contact
 
-[![Website](https://img.shields.io/badge/Website-rezaalz.pages.dev-0F172A?style=flat-square&logo=cloudflarepages&logoColor=F38020)](https://rezaalz.pages.dev/)
+[![Website](https://img.shields.io/badge/Website-rezamxs.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=38BDF8)](https://rezamxs.github.io/)
 [![Email](https://img.shields.io/badge/Email-rezaalizaedeh%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rezaalizaedeh@gmail.com)
 [![X](https://img.shields.io/badge/X-%40Reza__ali25-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Reza_ali25)
 
