@@ -1,61 +1,92 @@
-<p align="center">
-  <img src="./assets/banner.gif" alt="Reza (@rezamxs): Windows Desktop Apps, Python Data Systems, Browser Extensions" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner.png">
+  <img src="./assets/banner.gif" width="100%" alt="Reza Alizadeh · Software Engineer · Windows apps, browser extensions and data tools">
+</picture>
 
-Software developer building native Windows desktop applications in Rust and .NET, Python data and research systems, and lightweight browser extensions for Persian users.
+## About me
+
+I build Windows apps in Rust and C# and browser extensions for Persian readers. My projects tackle everyday problems, from tracking down a resource-hungry app to following a technical video in English. I also use Python for data pipelines and time-series research.
+
+[Portfolio](https://rezamxs.vercel.app/) · [Latest releases](#latest-releases) · [Contact](#connect-with-me) · [فارسی](#persian)
 
 ## Featured projects
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/MonitoringXS"><img src="./assets/previews/monitoringxs.jpg" alt="Monitoring XS showing grouped Windows applications with live CPU, memory, disk, network, and GPU metrics" width="100%"><br><strong>Monitoring XS</strong></a>
+      <a href="https://github.com/rezamxs/MonitoringXS"><img src="./assets/previews/monitoringxs.jpg" alt="Monitoring XS showing grouped Windows applications with live CPU, memory, disk, network, and GPU metrics" width="100%"><br><strong>Monitoring XS</strong></a><br><sub>Group Windows processes by app</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/OnyxView"><img src="./assets/previews/onyxview.jpg" alt="OnyxView photo viewer and mixed-media playlist on Windows" width="100%"><br><strong>OnyxView</strong></a>
+      <a href="https://github.com/rezamxs/OnyxView"><img src="./assets/previews/onyxview.jpg" alt="OnyxView photo viewer and mixed-media playlist on Windows" width="100%"><br><strong>OnyxView</strong></a><br><sub>Browse photos, audio and video together</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/Farsify"><img src="./assets/previews/farsify.jpg" alt="Sample article translated into Persian" width="100%"><br><strong>Farsify</strong></a>
+      <a href="https://github.com/rezamxs/Farsify"><img src="./assets/previews/farsify.jpg" alt="Sample article translated into Persian" width="100%"><br><strong>Farsify</strong></a><br><sub>Read web pages in Persian</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/farsisub"><img src="./assets/previews/farsisub.jpg" alt="Persian captions and appearance controls in a sample player" width="100%"><br><strong>FarsiSub</strong></a>
+      <a href="https://github.com/rezamxs/farsisub"><img src="./assets/previews/farsisub.jpg" alt="Persian captions and appearance controls in a sample player" width="100%"><br><strong>FarsiSub</strong></a><br><sub>Follow YouTube videos with Persian subtitles</sub>
     </td>
   </tr>
 </table>
 
-### Project details and releases
+## Engineering highlights
 
-| Project | Stack | Description | Releases |
-|---|---|---|---|
-| [MonitoringXS](https://github.com/rezamxs/MonitoringXS) | C#, .NET 10, WinUI 3 | Native Windows resource monitor that groups related processes into logical applications and tracks CPU, memory, disk, network, and GPU usage. | [![Release](https://img.shields.io/github/v/release/rezamxs/MonitoringXS?include_prereleases&sort=semver)](https://github.com/rezamxs/MonitoringXS/releases) |
-| [OnyxView](https://github.com/rezamxs/OnyxView) | Rust, egui, libVLC | Minimal Windows media viewer for photos, GIFs, audio, and video in one unified playlist with a dark glass interface. | [![Release](https://img.shields.io/github/v/release/rezamxs/OnyxView?sort=semver)](https://github.com/rezamxs/OnyxView/releases) |
-| [Farsify](https://github.com/rezamxs/Farsify) | JavaScript, WebExtension | Chrome and Firefox extension that translates web pages and selected text into Persian with viewport-first live progress and bilingual reading. | [![Release](https://img.shields.io/github/v/release/rezamxs/Farsify?sort=semver)](https://github.com/rezamxs/Farsify/releases) |
-| [FarsiSub](https://github.com/rezamxs/farsisub) | JavaScript, Gemini API | Chrome and Firefox extension that translates English YouTube captions into synced Persian subtitles. | [![Release](https://img.shields.io/github/v/release/rezamxs/farsisub?sort=semver)](https://github.com/rezamxs/farsisub/releases) |
-| [Adaptive Trader AI](https://github.com/rezamxs/Adaptive-Trader-AI) | Python, FastAPI, MT5 | Research algorithmic trading platform with MetaTrader 5 data pipelines, time-series evaluation, and signal-only risk controls. | Research |
-| [Hark Vazirmatn](https://github.com/rezamxs/hark-vazirmatn) | JavaScript, CSS | Renders Persian text on Hark with a bundled Vazirmatn font and keeps code and English blocks left to right. | [Source](https://github.com/rezamxs/hark-vazirmatn#readme) |
+- **Keeping Windows apps responsive.** [Monitoring XS](https://github.com/rezamxs/MonitoringXS/blob/main/src/MonitoringXS.Application/MonitoringCapturePipeline.cs) sets deadlines for slow collectors. [OnyxView](https://github.com/rezamxs/OnyxView/blob/main/rust/src/app/workers.rs) moves folder scans and thumbnail work off the UI thread.
+- **Handling changing content.** [Farsify tests](https://github.com/rezamxs/Farsify/blob/main/tests/content.py) cover translations that arrive after the page changes. [FarsiSub’s scheduler](https://github.com/rezamxs/farsisub/blob/main/src/core/scheduler.js) prioritizes captions near the playhead before translating ahead.
 
-## Focus areas and tools
+## Tech stack
 
-- **Windows desktop & systems:** Rust, C# (.NET 10, WinUI 3), Windows IPC, PowerShell, MSI and Inno Setup installers
-- **Backend & data:** Python, FastAPI, SQLite, time-series data pipelines
-- **Web & browser extensions:** TypeScript, JavaScript (Manifest V3 for Chrome and Firefox), HTML, CSS
-- **Automation & quality:** GitHub Actions CI/CD, CodeQL, automated tests, cross-browser packaging
+![Rust](https://img.shields.io/badge/Rust-142439?style=flat-square&logo=rust&logoColor=77DFD0)
+![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-142439?style=flat-square&logo=dotnet&logoColor=77DFD0)
+![Python](https://img.shields.io/badge/Python-142439?style=flat-square&logo=python&logoColor=77DFD0)
+![TypeScript](https://img.shields.io/badge/TypeScript-142439?style=flat-square&logo=typescript&logoColor=77DFD0)
+![JavaScript](https://img.shields.io/badge/JavaScript-142439?style=flat-square&logo=javascript&logoColor=77DFD0)
+![SQLite](https://img.shields.io/badge/SQLite-142439?style=flat-square&logo=sqlite&logoColor=77DFD0)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-142439?style=flat-square&logo=githubactions&logoColor=77DFD0)
 
-## Contact
+## GitHub activity
 
-[![Website](https://img.shields.io/badge/Website-rezamxs.vercel.app-111110?style=flat-square&logo=vercel&logoColor=white)](https://rezamxs.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-rezaalizaedeh%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rezaalizaedeh@gmail.com)
-[![X](https://img.shields.io/badge/X-%40Reza__ali25-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Reza_ali25)
+The four featured projects have **28 merged pull requests**, **15 releases including betas** and **190 package downloads** as of 26 December 2026. Downloads exclude checksum files and can include repeat downloads.
 
+<details>
+<summary>Activity by project</summary>
 
----
+| Project | Merged PRs | Releases | Downloads |
+| --- | ---: | ---: | ---: |
+| Monitoring XS | [16](https://github.com/rezamxs/MonitoringXS/pulls?q=is%3Apr+is%3Amerged) | [3](https://github.com/rezamxs/MonitoringXS/releases) | 10 |
+| OnyxView | [5](https://github.com/rezamxs/OnyxView/pulls?q=is%3Apr+is%3Amerged) | [6](https://github.com/rezamxs/OnyxView/releases) | 20 |
+| Farsify | [7](https://github.com/rezamxs/Farsify/pulls?q=is%3Apr+is%3Amerged) | [3](https://github.com/rezamxs/Farsify/releases) | 148 |
+| FarsiSub | [0](https://github.com/rezamxs/farsisub/pulls?q=is%3Apr+is%3Amerged) | [3](https://github.com/rezamxs/farsisub/releases) | 12 |
+
+</details>
+
+## Latest releases
+
+| Project | Version on 26 Dec 2026 | Platform |
+| --- | --- | --- |
+| [Monitoring XS](https://github.com/rezamxs/MonitoringXS/releases) | [v1.0.2 beta](https://github.com/rezamxs/MonitoringXS/releases/tag/v1.0.2) | Windows MSI |
+| [OnyxView](https://github.com/rezamxs/OnyxView/releases/latest) | [v2.1.2](https://github.com/rezamxs/OnyxView/releases/tag/v2.1.2) | Windows EXE |
+| [Farsify](https://github.com/rezamxs/Farsify/releases/latest) | [v2.0.2](https://github.com/rezamxs/Farsify/releases/tag/v2.0.2) | Chrome & Firefox |
+| [FarsiSub](https://github.com/rezamxs/farsisub/releases/latest) | [v1.2.0](https://github.com/rezamxs/farsisub/releases/tag/v1.2.0) | Chrome & Firefox |
+
+Also on GitHub · [Adaptive Trader AI](https://github.com/rezamxs/Adaptive-Trader-AI) for time-series research and [Hark Vazirmatn](https://github.com/rezamxs/hark-vazirmatn) for Persian typography.
+
+## Connect with me
+
+[![Website](https://img.shields.io/badge/Website-rezamxs.vercel.app-142439?style=flat-square&logo=vercel&logoColor=77DFD0)](https://rezamxs.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-rezaalizaedeh%40gmail.com-142439?style=flat-square&logo=gmail&logoColor=77DFD0)](mailto:rezaalizaedeh@gmail.com)
+[![X](https://img.shields.io/badge/X-%40Reza__ali25-142439?style=flat-square&logo=x&logoColor=77DFD0)](https://x.com/Reza_ali25)
+
+<a id="persian"></a>
+<details>
+<summary>معرفی فارسی</summary>
 
 <div dir="rtl">
 
-### خلاصه فارسی
+من رضا علیزاده‌ام. برای ویندوز با Rust و سی‌شارپ برنامه می‌سازم و روی ابزارهای فارسی‌خوانی در مرورگر کار می‌کنم. برای تحلیل داده‌های سری زمانی هم از پایتون استفاده می‌کنم.
 
-توسعه‌دهنده نرم‌افزار با تمرکز بر ساخت برنامه‌های بومی دسکتاپ ویندوز با Rust و .NET، سامانه‌های داده و پژوهشی با Python و افزونه‌های سبک مرورگر برای کاربران فارسی‌زبان. برای دانلود مستقیم نسخه‌های آماده هر پروژه می‌توانید به بخش Releases در جدول بالا سر بزنید.
+در گالری بالا می‌توانید نمونه‌کارها را ببینید. برای همکاری پروژه‌ای، از طریق [وب‌سایت](https://rezamxs.vercel.app/) یا [ایمیل](mailto:rezaalizaedeh@gmail.com) با من در تماس باشید.
 
 </div>
+</details>
