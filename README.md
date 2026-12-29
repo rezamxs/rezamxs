@@ -45,9 +45,6 @@ I build Windows apps in Rust and C# and browser extensions for Persian readers. 
 ![SQLite](https://img.shields.io/badge/SQLite-142439?style=flat-square&logo=sqlite&logoColor=77DFD0)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-142439?style=flat-square&logo=githubactions&logoColor=77DFD0)
 
-## GitHub activity
-
-The four featured projects have **28 merged pull requests**, **17 releases including betas** and **209 package downloads** as of 29 December 2026. Downloads exclude checksum files and can include repeat downloads.
 
 <details>
 <summary>Activity by project</summary>
@@ -70,7 +67,6 @@ The four featured projects have **28 merged pull requests**, **17 releases inclu
 | [Farsify](https://github.com/rezamxs/Farsify/releases/latest) | [v2.0.3](https://github.com/rezamxs/Farsify/releases/tag/v2.0.3) | Chrome & Firefox |
 | [FarsiSub](https://github.com/rezamxs/farsisub/releases/latest) | [v1.2.1](https://github.com/rezamxs/farsisub/releases/tag/v1.2.1) | Chrome & Firefox |
 
-Also on GitHub · [Adaptive Trader AI](https://github.com/rezamxs/Adaptive-Trader-AI) for time-series research and [Hark Vazirmatn](https://github.com/rezamxs/hark-vazirmatn) for Persian typography.
 
 On Telegram · [@najava_rezam_bot](https://t.me/najava_rezam_bot), a Telegram bot for downloading photos, videos, and audio from YouTube, Instagram, and X.
 
