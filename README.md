@@ -22,7 +22,7 @@ I build Windows apps in Rust and C# and browser extensions for Persian readers. 
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/rezamxs/Farsify"><img src="./assets/previews/farsify.gif" alt="Sample article translated into Persian" width="100%"><br><strong>Farsify</strong></a><br><sub>Read web pages in Persian</sub>
+      <a href="https://github.com/rezamxs/Farsify"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/previews/farsify.jpg"><img src="https://raw.githubusercontent.com/rezamxs/rezamxs/main/assets/previews/farsify.gif" alt="Sample article translated into Persian" width="100%"></picture><br><strong>Farsify</strong></a><br><sub>Read web pages in Persian</sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/rezamxs/farsisub"><img src="./assets/previews/farsisub.jpg" alt="Persian captions and appearance controls in a sample player" width="100%"><br><strong>FarsiSub</strong></a><br><sub>Follow YouTube videos with Persian subtitles</sub>
