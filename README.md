@@ -33,7 +33,7 @@ I build Windows apps in Rust and C# and browser extensions for Persian readers. 
 ## Engineering highlights
 
 - **Keeping Windows apps responsive.** [Monitoring XS](https://github.com/rezamxs/MonitoringXS/blob/main/src/MonitoringXS.Application/MonitoringCapturePipeline.cs) sets deadlines for slow collectors. [OnyxView](https://github.com/rezamxs/OnyxView/blob/main/rust/src/app/workers.rs) moves folder scans and thumbnail work off the UI thread.
-- **Handling changing content.** [Farsify tests](https://github.com/rezamxs/Farsify/blob/main/tests/content.py) cover translations that arrive after the page changes. [FarsiSub’s scheduler](https://github.com/rezamxs/farsisub/blob/main/src/core/scheduler.js) prioritizes captions near the playhead before translating ahead.
+- **Handling changing content.** [Farsify tests](https://github.com/rezamxs/Farsify/blob/main/tests/content.py) cover translations that arrive after the page changes. [FarsiSub's scheduler](https://github.com/rezamxs/farsisub/blob/main/src/core/scheduler.js) prioritizes captions near the playhead before translating ahead.
 
 ## Tech stack
 
@@ -47,30 +47,32 @@ I build Windows apps in Rust and C# and browser extensions for Persian readers. 
 
 ## GitHub activity
 
-The four featured projects have **28 merged pull requests**, **15 releases including betas** and **190 package downloads** as of 26 December 2026. Downloads exclude checksum files and can include repeat downloads.
+The four featured projects have **28 merged pull requests**, **17 releases including betas** and **209 package downloads** as of 29 December 2026. Downloads exclude checksum files and can include repeat downloads.
 
 <details>
 <summary>Activity by project</summary>
 
 | Project | Merged PRs | Releases | Downloads |
 | --- | ---: | ---: | ---: |
-| Monitoring XS | [16](https://github.com/rezamxs/MonitoringXS/pulls?q=is%3Apr+is%3Amerged) | [3](https://github.com/rezamxs/MonitoringXS/releases) | 10 |
-| OnyxView | [5](https://github.com/rezamxs/OnyxView/pulls?q=is%3Apr+is%3Amerged) | [6](https://github.com/rezamxs/OnyxView/releases) | 20 |
-| Farsify | [7](https://github.com/rezamxs/Farsify/pulls?q=is%3Apr+is%3Amerged) | [3](https://github.com/rezamxs/Farsify/releases) | 148 |
-| FarsiSub | [0](https://github.com/rezamxs/farsisub/pulls?q=is%3Apr+is%3Amerged) | [3](https://github.com/rezamxs/farsisub/releases) | 12 |
+| Monitoring XS | [16](https://github.com/rezamxs/MonitoringXS/pulls?q=is%3Apr+is%3Amerged) | [3](https://github.com/rezamxs/MonitoringXS/releases) | 11 |
+| OnyxView | [5](https://github.com/rezamxs/OnyxView/pulls?q=is%3Apr+is%3Amerged) | [6](https://github.com/rezamxs/OnyxView/releases) | 21 |
+| Farsify | [7](https://github.com/rezamxs/Farsify/pulls?q=is%3Apr+is%3Amerged) | [4](https://github.com/rezamxs/Farsify/releases) | 151 |
+| FarsiSub | [0](https://github.com/rezamxs/farsisub/pulls?q=is%3Apr+is%3Amerged) | [4](https://github.com/rezamxs/farsisub/releases) | 26 |
 
 </details>
 
 ## Latest releases
 
-| Project | Version on 26 Dec 2026 | Platform |
+| Project | Version on 29 Dec 2026 | Platform |
 | --- | --- | --- |
 | [Monitoring XS](https://github.com/rezamxs/MonitoringXS/releases) | [v1.0.2 beta](https://github.com/rezamxs/MonitoringXS/releases/tag/v1.0.2) | Windows MSI |
 | [OnyxView](https://github.com/rezamxs/OnyxView/releases/latest) | [v2.1.2](https://github.com/rezamxs/OnyxView/releases/tag/v2.1.2) | Windows EXE |
-| [Farsify](https://github.com/rezamxs/Farsify/releases/latest) | [v2.0.2](https://github.com/rezamxs/Farsify/releases/tag/v2.0.2) | Chrome & Firefox |
-| [FarsiSub](https://github.com/rezamxs/farsisub/releases/latest) | [v1.2.0](https://github.com/rezamxs/farsisub/releases/tag/v1.2.0) | Chrome & Firefox |
+| [Farsify](https://github.com/rezamxs/Farsify/releases/latest) | [v2.0.3](https://github.com/rezamxs/Farsify/releases/tag/v2.0.3) | Chrome & Firefox |
+| [FarsiSub](https://github.com/rezamxs/farsisub/releases/latest) | [v1.2.1](https://github.com/rezamxs/farsisub/releases/tag/v1.2.1) | Chrome & Firefox |
 
 Also on GitHub · [Adaptive Trader AI](https://github.com/rezamxs/Adaptive-Trader-AI) for time-series research and [Hark Vazirmatn](https://github.com/rezamxs/hark-vazirmatn) for Persian typography.
+
+On Telegram · [@najava_rezam_bot](https://t.me/najava_rezam_bot), a Telegram bot for downloading photos, videos, and audio from YouTube, Instagram, and X.
 
 ## Connect with me
 
@@ -86,7 +88,7 @@ Also on GitHub · [Adaptive Trader AI](https://github.com/rezamxs/Adaptive-Trade
 
 من رضا علیزاده‌ام. برای ویندوز با Rust و سی‌شارپ برنامه می‌سازم و روی ابزارهای فارسی‌خوانی در مرورگر کار می‌کنم. برای تحلیل داده‌های سری زمانی هم از پایتون استفاده می‌کنم.
 
-در گالری بالا می‌توانید نمونه‌کارها را ببینید. برای همکاری پروژه‌ای، از طریق [وب‌سایت](https://rezamxs.vercel.app/) یا [ایمیل](mailto:rezaalizaedeh@gmail.com) با من در تماس باشید.
+در گالری بالا می‌توانید نمونه‌کارها را ببینید. ربات تلگرام [@najava_rezam_bot](https://t.me/najava_rezam_bot) هم برای دانلود عکس، ویدیو و صدا از یوتیوب، اینستاگرام و X ساخته شده است. برای همکاری پروژه‌ای، از طریق [وب‌سایت](https://rezamxs.vercel.app/) یا [ایمیل](mailto:rezaalizaedeh@gmail.com) با من در تماس باشید.
 
 </div>
 </details>
