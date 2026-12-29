@@ -53,8 +53,8 @@ I build Windows apps in Rust and C# and browser extensions for Persian readers. 
 | --- | ---: | ---: | ---: |
 | Monitoring XS | [16](https://github.com/rezamxs/MonitoringXS/pulls?q=is%3Apr+is%3Amerged) | [3](https://github.com/rezamxs/MonitoringXS/releases) | 11 |
 | OnyxView | [5](https://github.com/rezamxs/OnyxView/pulls?q=is%3Apr+is%3Amerged) | [6](https://github.com/rezamxs/OnyxView/releases) | 21 |
-| Farsify | [7](https://github.com/rezamxs/Farsify/pulls?q=is%3Apr+is%3Amerged) | [4](https://github.com/rezamxs/Farsify/releases) | 151 |
-| FarsiSub | [0](https://github.com/rezamxs/farsisub/pulls?q=is%3Apr+is%3Amerged) | [4](https://github.com/rezamxs/farsisub/releases) | 26 |
+| Farsify | [8](https://github.com/rezamxs/Farsify/pulls?q=is%3Apr+is%3Amerged) | [5](https://github.com/rezamxs/Farsify/releases) | 154 |
+| FarsiSub | [1](https://github.com/rezamxs/farsisub/pulls?q=is%3Apr+is%3Amerged) | [5](https://github.com/rezamxs/farsisub/releases) | 30 |
 
 </details>
 
@@ -64,8 +64,8 @@ I build Windows apps in Rust and C# and browser extensions for Persian readers. 
 | --- | --- | --- |
 | [Monitoring XS](https://github.com/rezamxs/MonitoringXS/releases) | [v1.0.2 beta](https://github.com/rezamxs/MonitoringXS/releases/tag/v1.0.2) | Windows MSI |
 | [OnyxView](https://github.com/rezamxs/OnyxView/releases/latest) | [v2.1.2](https://github.com/rezamxs/OnyxView/releases/tag/v2.1.2) | Windows EXE |
-| [Farsify](https://github.com/rezamxs/Farsify/releases/latest) | [v2.0.3](https://github.com/rezamxs/Farsify/releases/tag/v2.0.3) | Chrome & Firefox |
-| [FarsiSub](https://github.com/rezamxs/farsisub/releases/latest) | [v1.2.1](https://github.com/rezamxs/farsisub/releases/tag/v1.2.1) | Chrome & Firefox |
+| [Farsify](https://github.com/rezamxs/Farsify/releases/latest) | [v2.0.4](https://github.com/rezamxs/Farsify/releases/tag/v2.0.4) | Chrome & Firefox |
+| [FarsiSub](https://github.com/rezamxs/farsisub/releases/latest) | [v1.2.2](https://github.com/rezamxs/farsisub/releases/tag/v1.2.2) | Chrome & Firefox |
 
 
 On Telegram · [@najava_rezam_bot](https://t.me/najava_rezam_bot), a Telegram bot for downloading photos, videos, and audio from YouTube, Instagram, and X.
